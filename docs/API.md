@@ -10,7 +10,7 @@ POST /api/auth/login
 ```json
 {
   "username": "demo",
-  "password": "secret"
+  "password": "your_password"
 }
 ```
 
