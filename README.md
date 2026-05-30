@@ -35,6 +35,12 @@ java -jar target/*.jar
 
 Open the demo at http://localhost:8080
 
+## Demo
+![Demo screenshot](docs/demo-placeholder.png)
+
+## API
+Full API reference is available in the `docs` folder: [API Reference](docs/API.md)
+
 ## Project Structure
 - `src/main/java` — application source
 - `src/main/resources` — config, intents.json, static frontend
